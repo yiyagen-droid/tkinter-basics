@@ -1,0 +1,17 @@
+import tkinter
+
+screen = tkinter.Tk()
+screen.geometry("800x800")
+
+def click():
+    colour = entry.get()
+    screen.config(bg = colour)
+
+label = tkinter.Label(screen, text = "Text", bg = "black", fg = "white", font = ("arial", 10))
+entry = tkinter.Entry(screen)
+button = tkinter.Button(screen, text = "Button", command = click)
+label.pack()
+entry.pack()
+button.pack()
+
+screen.mainloop()
